@@ -76,7 +76,7 @@ body {
 #map-container {
     width: 70%; /* Ширина блока map-container относительно блока main-container*/
 	height: 100%; /* Высота блока map-container относительно блока main-container */
-    background-color: #FAEBD7; /* Фоновый цвет блока */
+    background-color: #00FF00; /* Фоновый цвет блока */
     position: relative; /* Тип позиционирования блока: относительное */
 }
 
@@ -124,4 +124,5 @@ body {
     z-index: 100; /* Уровень перекрытия — поверх большинства других элементов (как у шапки) */
     position: relative; /* Тип позиционирования блока: относительное */
 }
+
 
